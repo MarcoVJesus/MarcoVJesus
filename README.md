@@ -13,8 +13,7 @@ Boas práticas de estabilidade de infraestrutura, monitorização e gestão de i
 Consolidação de competências técnicas com vista à evolução como Network Engineer.
 Este repositório é atualizado de forma contínua, acompanhando a minha progressão técnica e profissional.
 
-📫 Contacto
-Se tiveres curiosidade em saber mais sobre este percurso ou quiseres entrar em contacto, estou disponível através do "[LinkedIn](https://www.linkedin.com/in/marcovjesus/)".
+📫 Se tiveres curiosidade em saber mais sobre este percurso ou quiseres entrar em contacto, estou disponível através do "[LinkedIn](https://www.linkedin.com/in/marcovjesus/)".
 <!--
 **MarcoVJesus/MarcoVJesus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
