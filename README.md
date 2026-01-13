@@ -1,10 +1,10 @@
-## 👋 Sobre este Repositório
+## 👋 Sobre este repositório
 
 Este repositório documenta o meu percurso contínuo de aprendizagem em **redes de computadores e administração de sistemas**, com foco em conteúdos de Redes.
 
-Concluí o curso de **Técnico Especialista em Gestão de Redes e Sistemas Informáticos (CINEL)** e exerço atualmente funções num **Network Operations Center (NOC)**, onde participo na monitorização de infraestruturas, diagnóstico e resolução de incidentes, contribuindo para a disponibilidade, estabilidade e uptime dos serviços.
+Concluí o curso de **Técnico Especialista em Gestão de Redes e Sistemas Informáticos (CINEL)** e exerço atualmente funções como ** Network Operations Technician**, onde participo na monitorização de infraestruturas, diagnóstico e resolução de incidentes, contribuindo para a disponibilidade, estabilidade e uptime de serviços.
 
-Este espaço funciona como portfolio técnico e também como uma forma de partilhar a minha jornada de aprendizagem, reunindo exercícios práticos, laboratórios e projetos baseados em cenários realistas, próximos do contexto operacional.
+Este espaço funciona como umportfolio técnico e também como uma forma de partilhar a minha jornada de aprendizagem, reunindo exercícios práticos, laboratórios e projetos baseados em cenários realistas, próximos do contexto operacional.
 
 Os conteúdos deste repositório incidem sobretudo em:
 Fundamentos de Redes (routing, switching, VLANs, endereçamento IP);
