@@ -1,17 +1,12 @@
-## 👋 Sobre este repositório
+## 👩🏻‍💻 Marco Jesus
 
-Este repositório documenta o meu percurso contínuo de aprendizagem em **redes de computadores e administração de sistemas**, com foco em conteúdos de Redes.
+**`Network Engineering`**
 
-Concluí o curso de **Técnico Especialista em Gestão de Redes e Sistemas Informáticos (CINEL)** e exerço atualmente funções como ** Network Operations Technician**, onde participo na monitorização de infraestruturas, diagnóstico e resolução de incidentes, contribuindo para a disponibilidade, estabilidade e uptime de serviços.
+Reúno aqui a minha aprendizagem em redes de computadores e administração de sistemas, com foco em exercícios práticos e laboratórios realistas.
 
-Este espaço funciona como umportfolio técnico e também como uma forma de partilhar a minha jornada de aprendizagem, reunindo exercícios práticos, laboratórios e projetos baseados em cenários realistas, próximos do contexto operacional.
+Sou Técnico Especialista em Gestão de Redes e Sistemas Informáticos (CINEL) e desempenho funções como Network Operations Technician, participando na monitorização de infraestruturas, diagnóstico de incidentes e manutenção do uptime e estabilidade de serviços.
 
-Os conteúdos deste repositório incidem sobretudo em:
-Fundamentos de Redes (routing, switching, VLANs, endereçamento IP);
-Troubleshooting e isolamento de falhas em ambientes simulados;
-Boas práticas de estabilidade de infraestrutura, monitorização e gestão de incidentes;
-Consolidação de competências técnicas com vista à evolução como Network Engineer.
-Este repositório é atualizado de forma contínua, acompanhando a minha progressão técnica e profissional.
+Partilho neste espaço o meu percurso, projetos e a minha curiosidade, mostrando o desenvolvimento contínuo das minhas competências técnicas em redes e sistemas.
 
 📫 Se tiveres curiosidade em saber mais sobre este percurso ou quiseres entrar em contacto, estou disponível através do "[LinkedIn](https://www.linkedin.com/in/marcovjesus/)".
 <!--
